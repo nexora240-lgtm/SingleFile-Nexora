@@ -1,0 +1,19 @@
+{
+  "hosting": {
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      ".firebaserc",
+      "deploy-all.ps1",
+      "firebase-debug.log",
+      "**/.git/**",
+      "*.ps1"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/Nexora-Singlefile-v1.1.html"
+      }
+    ]
+  }
+}
